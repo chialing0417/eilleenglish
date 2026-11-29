@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://eilleenglish.netlify.app/sitemap.xml
+Sitemap: https://eilleenglish.pages.dev/sitemap.xml
