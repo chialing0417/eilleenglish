@@ -1,0 +1,6 @@
+# The site moved to Cloudflare Pages; send old netlify.app visitors there.
+[[redirects]]
+  from = "/*"
+  to = "https://eilleenglish.pages.dev/:splat"
+  status = 301
+  force = true
