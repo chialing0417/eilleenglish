@@ -242,7 +242,8 @@ nav .wrap{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap}
 .timeline time{font-family:Newsreader,serif;color:var(--deep);white-space:nowrap}
 .timeline em{display:block;font-style:normal;color:var(--mute);font-size:15px}
 .contact .wrap{border-top:1px solid var(--ink);padding-top:22px}
-.mail{font-family:Newsreader,serif;font-size:clamp(22px,2.6vw,30px);color:var(--deep);overflow-wrap:anywhere;margin:6px 0 16px}
+.mail{display:flex;align-items:center;gap:.4em;font-family:Newsreader,serif;font-size:clamp(22px,2.6vw,30px);color:var(--deep);overflow-wrap:anywhere;margin:6px 0 16px}
+.mail .env{width:1.05em;height:1.05em;flex:none}
 .copy{all:unset;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);font-size:15px}
 .copy:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
 footer{border-top:1px solid var(--ink);padding:20px max(5vw,16px);font-size:14px;color:var(--mute)}
@@ -450,7 +451,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
     </div>
     <div>
       <p class="it" style="font-size:18px;margin:0">Email</p>
-      <p class="mail">chialing0417@gmail.com</p>
+      <p class="mail"><svg class="env" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 6.5l9 6.5 9-6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>chialing0417@gmail.com</p>
       <div class="cta">
         <button class="copy" type="button" id="copy-mail" data-copy="chialing0417@gmail.com"><span class="zh">複製 Email</span><span class="en">Copy email</span></button>
         <a class="copy" href="https://www.linkedin.com/in/eilleen-chang-69488697/">LinkedIn</a>
