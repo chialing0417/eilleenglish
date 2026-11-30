@@ -244,6 +244,12 @@ nav .wrap{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap}
 .contact .wrap{border-top:1px solid var(--ink);padding-top:22px}
 .mail{display:flex;align-items:center;gap:.4em;font-family:Newsreader,serif;font-size:clamp(22px,2.6vw,30px);color:var(--deep);overflow-wrap:anywhere;margin:6px 0 16px}
 .mail .env{width:1.05em;height:1.05em;flex:none}
+.ci{display:block;width:30px;height:30px;color:var(--deep);margin-bottom:10px}
+.schools .pin{width:14px;height:14px;vertical-align:-2px;margin-right:4px;color:var(--deep)}
+h2 .ti{width:.85em;height:.85em;vertical-align:-.08em;margin-right:.3em;color:var(--deep)}
+.sprig{display:flex;align-items:center;gap:14px;max-width:560px;margin:0 auto clamp(20px,3vw,32px)}
+.sprig::before,.sprig::after{content:"";flex:1;border-top:1px solid var(--line)}
+.sprig svg{width:30px;height:30px;flex:none}
 .copy{all:unset;cursor:pointer;display:inline-flex;align-items:center;min-height:44px;padding:0 20px;border:1px solid var(--ink);font-size:15px}
 .copy:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
 footer{border-top:1px solid var(--ink);padding:20px max(5vw,16px);font-size:14px;color:var(--mute)}
@@ -308,11 +314,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 <div class="rule"><div class="rule-in"></div></div>
 
 <section class="band" id="teaching">
+<div class="sprig" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M30 56 C30 42 31 28 37 10" stroke="#3c5166" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M30.5 44 C23 44 15 40 14 34 C17 30 26 35 30.5 44Z" fill="#aebccb" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M31.5 32 C37 31 46 27 49 20 C45 17 35 23 31.5 32Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M34 20 C29 19 25 15 24 10 C28 9 32 13 34 20Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
   <div class="wrap">
     <h2><span class="zh">教學與服務</span><span class="en">Teaching and services</span></h2>
     <p class="mute"><span class="zh">新北與線上授課：一對一家教、小班、線上課程與企業內訓，<br>依學員目標規劃<span style="white-space:nowrap">教材</span>、進度與成果測驗。</span><span class="en">In New Taipei and online: one-on-one tutoring, small groups, online courses and in-company training, with materials, pacing and progress tests planned around each learner's goal.</span></p>
     <div class="cols">
       <article class="col">
+        <svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M5 3.5h9l4 4V20.5H5z M14 3.5v4h4 M8 11h7 M8 14h7 M8 17h4"/><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M20.5 9.5l-6 6-1.6.4.4-1.6 6-6z"/></svg>
         <p class="it">IELTS</p>
         <h3><span class="zh">雅思學術組</span><span class="en">IELTS Academic</span></h3>
         <p><span class="zh">雅思線上課程，聽、說、讀、寫四項完整準備。</span><span class="en">All four skills, taught online.</span></p>
@@ -324,6 +332,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         </ul>
       </article>
       <article class="col">
+        <svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M4 15v-3a8 8 0 0 1 16 0v3 M4 14.5h3.2v6H5.2a1.2 1.2 0 0 1-1.2-1.2z M20 14.5h-3.2v6h2a1.2 1.2 0 0 0 1.2-1.2z"/></svg>
         <p class="it">TOEFL</p>
         <h3><span class="zh">托福 iBT</span><span class="en">TOEFL iBT</span></h3>
         <p><span class="zh">托福線上課程，聽、說、讀、寫四項完整準備。</span><span class="en">All four skills, taught online.</span></p>
@@ -335,6 +344,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         </ul>
       </article>
       <article class="col">
+        <svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 6.5C9.5 5 6.5 4.5 3 5v13c3.5-.5 6.5 0 9 1.5 2.5-1.5 5.5-2 9-1.5V5c-3.5-.5-6.5 0-9 1.5z M12 6.5v13"/></svg>
         <p class="it">K–12</p>
         <h3><span class="zh">國際學校英文</span><span class="en">International school English</span></h3>
         <p><span class="zh">國際學校英文家教，美式課綱 K–12，一對一與小班。</span><span class="en">American-curriculum K–12, one-on-one and small groups.</span></p>
@@ -349,6 +359,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         </ul>
       </article>
       <article class="col">
+        <svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M2.5 9.5 12 5l9.5 4.5L12 14z M6.5 11.5v4.5c3 2 8 2 11 0v-4.5 M21.5 9.5v5"/></svg>
         <p class="it">Academic</p>
         <h3><span class="zh">大學與研究所學術英文</span><span class="en">Undergraduate &amp; graduate academic English</span></h3>
         <p><span class="zh">給大學與研究所學生的線上課程。</span><span class="en">Online courses for university and graduate students.</span></p>
@@ -360,6 +371,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         </ul>
       </article>
       <article class="col wide">
+        <svg class="ci" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M3 8h18v11.5H3z M9 8V5.5h6V8 M3 13h18 M11 12v2.5h2V12"/></svg>
         <p class="it">Corporate</p>
         <h3><span class="zh">企業英文培訓</span><span class="en">Corporate English training</span></h3>
         <p><span class="zh">企業教育訓練講師，依團隊需求規劃課程並搭配實際演練。</span><span class="en">In-company trainer, with courses planned around each team's needs and practised through role-play.</span></p>
@@ -376,6 +388,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </section>
 
 <section class="band soft" id="results">
+<div class="sprig" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M30 56 C30 42 31 28 37 10" stroke="#3c5166" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M30.5 44 C23 44 15 40 14 34 C17 30 26 35 30.5 44Z" fill="#aebccb" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M31.5 32 C37 31 46 27 49 20 C45 17 35 23 31.5 32Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M34 20 C29 19 25 15 24 10 C28 9 32 13 34 20Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
   <div class="wrap">
     <div class="result">
       <div>
@@ -404,10 +417,10 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
         <p class="mute"><span class="zh">從申請文件到英文能力準備，協助學生錄取紐約大學研究所、雪梨大學、墨爾本大學、南加州大學等學校。</span><span class="en">From application documents to English preparation, I've helped students gain admission to NYU graduate school, the University of Sydney, the University of Melbourne, USC and more.</span></p>
       </div>
       <ul class="schools" aria-label="Universities">
-        <li>New York University<span><span class="zh">紐約大學研究所</span><span class="en">USA</span></span></li>
-        <li>University of Sydney<span><span class="zh">雪梨大學</span><span class="en">Australia</span></span></li>
-        <li>University of Melbourne<span><span class="zh">墨爾本大學</span><span class="en">Australia</span></span></li>
-        <li>University of Southern California<span><span class="zh">南加州大學</span><span class="en">USA</span></span></li>
+        <li>New York University<span><span class="zh">紐約大學研究所</span><span class="en"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>USA</span></span></li>
+        <li>University of Sydney<span><span class="zh">雪梨大學</span><span class="en"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Australia</span></span></li>
+        <li>University of Melbourne<span><span class="zh">墨爾本大學</span><span class="en"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>Australia</span></span></li>
+        <li>University of Southern California<span><span class="zh">南加州大學</span><span class="en"><svg class="pin" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M12 21s-6.5-6.2-6.5-11a6.5 6.5 0 0 1 13 0c0 4.8-6.5 11-6.5 11z"/><circle cx="12" cy="10" r="2.3" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg>USA</span></span></li>
       </ul>
     </div>
     <div class="facts">
@@ -419,10 +432,11 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </section>
 
 <section class="band" id="translation">
+<div class="sprig" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M30 56 C30 42 31 28 37 10" stroke="#3c5166" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M30.5 44 C23 44 15 40 14 34 C17 30 26 35 30.5 44Z" fill="#aebccb" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M31.5 32 C37 31 46 27 49 20 C45 17 35 23 31.5 32Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M34 20 C29 19 25 15 24 10 C28 9 32 13 34 20Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
   <div class="wrap two">
     <div>
       <p class="it" style="font-size:18px">Translation</p>
-      <h2><span class="zh">中英翻譯與編修</span><span class="en">English–Chinese translation and editing</span></h2>
+      <h2><svg class="ti" viewBox="0 0 24 24" aria-hidden="true"><text x="1" y="11" font-size="9.5" fill="currentColor">中</text><text x="12.5" y="21" font-weight="700" font-size="7.5" fill="currentColor">EN</text><path stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M13 5.5h7l-2-2 M20 5.5l-2 2 M11 18.5H4l2-2 M4 18.5l2 2"/></svg><span class="zh">中英翻譯與編修</span><span class="en">English–Chinese translation and editing</span></h2>
       <p class="mute"><span class="zh">2016 年起接案，涵蓋音樂、藝術、媒體與科技產業。</span><span class="en">Freelance since 2016 across music, arts, media and technology.</span></p>
       <ul class="clients" aria-label="Clients"><li><span class="zh">大港開唱</span><span class="en">Megaport Festival</span></li><li>VIVE Arts</li><li>JUKSY</li><li>Siemens Gamesa</li><li>Microsoft APC</li></ul>
     </div>
@@ -436,6 +450,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </section>
 
 <section class="band soft" id="experience">
+<div class="sprig" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M30 56 C30 42 31 28 37 10" stroke="#3c5166" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M30.5 44 C23 44 15 40 14 34 C17 30 26 35 30.5 44Z" fill="#aebccb" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M31.5 32 C37 31 46 27 49 20 C45 17 35 23 31.5 32Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M34 20 C29 19 25 15 24 10 C28 9 32 13 34 20Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
   <div class="wrap">
     <h2><span class="zh">教學經歷</span><span class="en">Teaching experience</span></h2>
     <ol class="timeline" id="timeline"></ol>
@@ -444,6 +459,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 </section>
 
 <section class="band contact" id="contact">
+<div class="sprig" aria-hidden="true"><svg viewBox="0 0 64 64"><path d="M30 56 C30 42 31 28 37 10" stroke="#3c5166" stroke-width="2.6" fill="none" stroke-linecap="round"/><path d="M30.5 44 C23 44 15 40 14 34 C17 30 26 35 30.5 44Z" fill="#aebccb" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M31.5 32 C37 31 46 27 49 20 C45 17 35 23 31.5 32Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/><path d="M34 20 C29 19 25 15 24 10 C28 9 32 13 34 20Z" fill="#e4e9ee" stroke="#3c5166" stroke-width="2.2" stroke-linejoin="round"/></svg></div>
   <div class="wrap two">
     <div>
       <h2><span class="zh">預約諮詢</span><span class="en">Get in touch</span></h2>
