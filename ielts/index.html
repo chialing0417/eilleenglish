@@ -220,7 +220,7 @@ nav .wrap{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap}
 footer{border-top:1px solid var(--ink);padding:20px max(5vw,16px);font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:1000px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.col.wide{grid-column:span 2}}
-@media(max-width:1180px){.links{display:none}.menu-btn{display:inline-flex}nav.open .links{display:flex;flex-direction:column;order:3;width:100%;gap:0;border-top:1px solid var(--line);margin-top:6px}nav.open .links a{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line)}}
+@media(max-width:1260px){.links{display:none}.menu-btn{display:inline-flex}nav.open .links{display:flex;flex-direction:column;order:3;width:100%;gap:0;border-top:1px solid var(--line);margin-top:6px}nav.open .links a{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line)}}
 @media(max-width:760px){.hero .wrap,.result,.two{grid-template-columns:minmax(0,1fr)}.links{display:none}.menu-btn{display:inline-flex}nav.open .links{display:flex;flex-direction:column;order:3;width:100%;gap:0;border-top:1px solid var(--line);margin-top:6px}nav.open .links a{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line)}.timeline{grid-template-columns:minmax(0,1fr)}.plate{max-width:440px}}
 @media(max-width:560px){.schools{grid-template-columns:minmax(0,1fr)}.cols,.facts{grid-template-columns:minmax(0,1fr)}.col.wide{grid-column:auto}.col.wide ul{columns:1}.timeline li{grid-template-columns:minmax(0,1fr);gap:0}.nums .line{display:none}.label{right:10px;bottom:10px;width:min(180px,50%);font-size:12px;line-height:1.55;padding:8px 11px}.label b{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -257,6 +257,17 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:760px){.gallery{grid-template-columns:minmax(0,1fr)}.spec{max-width:460px}}
 @media(max-width:560px){.steps{grid-template-columns:minmax(0,1fr)}}
 .flinks{display:flex;flex-wrap:wrap;gap:6px 22px;margin:0;padding:0;list-style:none}.flinks a{text-decoration:none}.flinks a:hover{text-decoration:underline;text-underline-offset:4px}footer .wrap.fl{padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid var(--line)}
+
+.dd{position:relative;display:flex}
+.dd-btn{all:unset;cursor:pointer;display:inline-flex;align-items:center;gap:5px;padding:6px 0;font-size:15px}
+.dd-btn svg{width:11px;height:11px;transition:transform .15s}
+.dd-btn:hover,.dd-btn:focus-visible{color:var(--deep);text-decoration:underline;text-underline-offset:5px}
+.dd-btn:focus-visible{outline:2px solid var(--deep);outline-offset:2px}
+.dd-menu{display:none;position:absolute;top:100%;left:-16px;z-index:10;min-width:230px;background:var(--bg);border:1px solid var(--ink);padding:6px 0}
+.dd-menu a{display:block;padding:9px 16px!important;white-space:nowrap}
+.dd:hover .dd-menu,.dd:focus-within .dd-menu,.dd.open .dd-menu{display:block}
+.dd:hover .dd-btn svg,.dd.open .dd-btn svg{transform:rotate(180deg)}
+@media(max-width:1260px){nav.open .dd{flex-direction:column}nav.open .dd-btn{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line);pointer-events:none}nav.open .dd-btn svg{display:none}nav.open .dd-menu{display:block;position:static;border:0;padding:0;min-width:0;background:none}nav.open .dd-menu a{padding:12px 0 12px 18px!important}}
 </style>
 </head>
 <body>
@@ -268,8 +279,15 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <a href="/ielts/" aria-current="page"><span class="zh">雅思測驗</span><span class="en">IELTS</span></a>
       <a href="/toefl/"><span class="zh">托福測驗</span><span class="en">TOEFL</span></a>
       <a href="/#results"><span class="zh">教學成果</span><span class="en">Results</span></a>
-      <a href="/translation/"><span class="zh">中英互譯</span><span class="en">Translation</span></a>
       <a href="/blog/"><span class="zh">Ms. Eilleen 專欄</span><span class="en">Ms. Eilleen's Column</span></a>
+      <div class="dd">
+        <button class="dd-btn" type="button" aria-expanded="false" aria-controls="more-menu"><span class="zh">更多服務</span><span class="en">More services</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="M2 4.5l4 3.5 4-3.5" stroke="currentColor" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <div class="dd-menu" id="more-menu">
+          <a href="/academic-english/"><span class="zh">大學與研究所學術英文</span><span class="en">Academic English</span></a>
+          <a href="/corporate-training/"><span class="zh">企業培訓・師資培訓</span><span class="en">Corporate &amp; teacher training</span></a>
+          <a href="/translation/"><span class="zh">中英互譯</span><span class="en">Translation</span></a>
+        </div>
+      </div>
       <a href="/faq/"><span class="zh">常見問題</span><span class="en">FAQ</span></a>
       <a href="#contact"><span class="zh">預約諮詢</span><span class="en">Contact</span></a>
     </div>
@@ -442,6 +460,7 @@ document.querySelectorAll('#nav-links a').forEach(a=>a.addEventListener('click',
 const cm=document.getElementById('copy-mail');
 cm.addEventListener('click',async()=>{const z=cm.querySelector('.zh'),e=cm.querySelector('.en');try{await navigator.clipboard.writeText(cm.dataset.copy);z.textContent='已複製';e.textContent='Copied'}catch(err){z.textContent='請手動複製';e.textContent='Copy it manually'}setTimeout(()=>{z.textContent='複製 Email';e.textContent='Copy email'},2200)});
 }
+{const dd=document.querySelector('.dd'),db=dd&&dd.querySelector('.dd-btn');if(db){db.addEventListener('click',e=>{e.stopPropagation();const o=dd.classList.toggle('open');db.setAttribute('aria-expanded',String(o))});document.addEventListener('click',e=>{if(!dd.contains(e.target)){dd.classList.remove('open');db.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){dd.classList.remove('open');db.setAttribute('aria-expanded','false')}})}}
 </script>
 </body>
 </html>
