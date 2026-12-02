@@ -228,6 +228,7 @@ nav .wrap{display:flex;align-items:center;gap:8px 28px;flex-wrap:wrap}
 footer{border-top:1px solid var(--ink);padding:20px max(5vw,16px);font-size:14px;color:var(--mute)}
 footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 @media(max-width:1000px){.cols{grid-template-columns:repeat(2,minmax(0,1fr))}.col.wide{grid-column:span 2}}
+@media(max-width:1180px){.links{display:none}.menu-btn{display:inline-flex}nav.open .links{display:flex;flex-direction:column;order:3;width:100%;gap:0;border-top:1px solid var(--line);margin-top:6px}nav.open .links a{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line)}}
 @media(max-width:760px){.hero .wrap,.result,.two{grid-template-columns:minmax(0,1fr)}.links{display:none}.menu-btn{display:inline-flex}nav.open .links{display:flex;flex-direction:column;order:3;width:100%;gap:0;border-top:1px solid var(--line);margin-top:6px}nav.open .links a{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line)}.timeline{grid-template-columns:minmax(0,1fr)}.plate{max-width:440px}}
 @media(max-width:560px){.schools{grid-template-columns:minmax(0,1fr)}.cols,.facts{grid-template-columns:minmax(0,1fr)}.col.wide{grid-column:auto}.col.wide ul{columns:1}.timeline li{grid-template-columns:minmax(0,1fr);gap:0}.nums .line{display:none}.label{right:10px;bottom:10px;width:min(180px,50%);font-size:12px;line-height:1.55;padding:8px 11px}.label b{font-size:16px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
@@ -271,11 +272,13 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
   <div class="wrap">
     <a class="brand" href="/">EILLEENGLISH</a>
     <div class="links" id="nav-links">
-      <a href="/"><span class="zh">首頁</span><span class="en">Home</span></a>
       <a href="/international-school-english/"><span class="zh">國際學校課程</span><span class="en">International school</span></a>
       <a href="/ielts/"><span class="zh">雅思測驗</span><span class="en">IELTS</span></a>
       <a href="/toefl/" aria-current="page"><span class="zh">托福測驗</span><span class="en">TOEFL</span></a>
       <a href="/#results"><span class="zh">教學成果</span><span class="en">Results</span></a>
+      <a href="/translation/"><span class="zh">中英互譯</span><span class="en">Translation</span></a>
+      <a href="/blog/"><span class="zh">文章</span><span class="en">Articles</span></a>
+      <a href="/faq/"><span class="zh">常見問題</span><span class="en">FAQ</span></a>
       <a href="#contact"><span class="zh">預約諮詢</span><span class="en">Contact</span></a>
     </div>
     <button class="menu-btn" type="button" id="menu-btn" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><svg viewBox="0 0 20 20" aria-hidden="true"><path d="M2 5h16M2 10h16M2 15h16" stroke="currentColor" stroke-width="1.6" fill="none"/></svg></button>
