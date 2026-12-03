@@ -270,6 +270,16 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
 .dd:hover .dd-menu,.dd:focus-within .dd-menu,.dd.open .dd-menu{display:block}
 .dd:hover .dd-btn svg,.dd.open .dd-btn svg{transform:rotate(180deg)}
 @media(max-width:1260px){nav.open .dd{flex-direction:column}nav.open .dd-btn{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line);pointer-events:none}nav.open .dd-btn svg{display:none}nav.open .dd-menu{display:block;position:static;border:0;padding:0;min-width:0;background:none}nav.open .dd-menu a{padding:12px 0 12px 18px!important}}
+
+.copy.line{background:#06c755;border-color:#06c755;color:#fff;--line-bg:#06c755}
+.copy.line:hover{background:#05b04b;border-color:#05b04b;--line-bg:#05b04b}
+.line-fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:6;display:inline-flex;align-items:center;gap:6px;height:48px;padding:0 18px 0 14px;border-radius:24px;background:#06c755;color:#fff;--line-bg:#06c755;text-decoration:none;font:500 15px/1 "Noto Sans TC",system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.line-fab:hover{background:#05b04b;--line-bg:#05b04b}
+.line-fab:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+.line-fab .bi{width:24px;height:24px}
+@media print{.line-fab{display:none}}
+footer{padding-bottom:88px!important}
+
 </style>
 </head>
 <body>
@@ -448,6 +458,7 @@ footer .wrap{display:flex;justify-content:space-between;flex-wrap:wrap;gap:8px}
       <p class="it" style="font-size:18px;margin:0">Email</p>
       <p class="mail"><svg class="env" viewBox="0 0 24 24" aria-hidden="true"><rect x="2.5" y="5" width="19" height="14" rx="1.5" fill="none" stroke="currentColor" stroke-width="1.5"/><path d="M3 6.5l9 6.5 9-6.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linejoin="round"/></svg>chialing0417@gmail.com</p>
       <div class="cta">
+        <a class="copy line" href="https://line.me/R/ti/p/@984cnrzh" target="_blank" rel="noopener"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2c-5.2 0-9.4 3.4-9.4 7.6 0 3.8 3.3 6.9 7.8 7.5.3.1.7.2.8.5.1.2.1.6 0 .9l-.1.8c0 .2-.2.9.8.5s5.4-3.2 7.4-5.5c1.4-1.5 2-3 2-4.7 0-4.2-4.1-7.6-9.3-7.6Z"/><path fill="var(--line-bg,#06c755)" d="M6.4 8.6h.9v3.6h2v.8H6.4Zm3.4 0h.9V13h-.9Zm1.8 0h.8l1.9 2.8V8.6h.9V13h-.8l-1.9-2.8V13h-.9Zm4.4 0h2.9v.8h-2v1h2v.8h-2v1h2v.8h-2.9Z"/></svg><span class="zh">LINE 諮詢</span><span class="en">Chat on LINE</span></a>
         <button class="copy" type="button" id="copy-mail" data-copy="chialing0417@gmail.com"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><rect x="8.5" y="8.5" width="11" height="12" rx="1.5" stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round"/><path stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M15.5 8.5V5a1.5 1.5 0 0 0-1.5-1.5H6A1.5 1.5 0 0 0 4.5 5v10A1.5 1.5 0 0 0 6 16.5h2.5"/></svg><span class="zh">複製 Email</span><span class="en">Copy email</span></button>
         <a class="copy" href="https://www.linkedin.com/in/eilleen-chang-69488697/"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path stroke="currentColor" stroke-width="1.6" fill="none" stroke-linecap="round" stroke-linejoin="round" d="M13 4.5h6.5V11 M19.5 4.5 11 13 M17.5 14v4.5a1.5 1.5 0 0 1-1.5 1.5H6a1.5 1.5 0 0 1-1.5-1.5V8.5A1.5 1.5 0 0 1 6 7h4.5"/></svg>LinkedIn</a>
       </div>
@@ -474,5 +485,6 @@ cm.addEventListener('click',async()=>{const z=cm.querySelector('.zh'),e=cm.query
 }
 {const dd=document.querySelector('.dd'),db=dd&&dd.querySelector('.dd-btn');if(db){db.addEventListener('click',e=>{e.stopPropagation();const o=dd.classList.toggle('open');db.setAttribute('aria-expanded',String(o))});document.addEventListener('click',e=>{if(!dd.contains(e.target)){dd.classList.remove('open');db.setAttribute('aria-expanded','false')}});document.addEventListener('keydown',e=>{if(e.key==='Escape'){dd.classList.remove('open');db.setAttribute('aria-expanded','false')}})}}
 </script>
+<a class="line-fab" href="https://line.me/R/ti/p/@984cnrzh" target="_blank" rel="noopener" aria-label="LINE 諮詢 Chat on LINE"><svg class="bi" viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3.2c-5.2 0-9.4 3.4-9.4 7.6 0 3.8 3.3 6.9 7.8 7.5.3.1.7.2.8.5.1.2.1.6 0 .9l-.1.8c0 .2-.2.9.8.5s5.4-3.2 7.4-5.5c1.4-1.5 2-3 2-4.7 0-4.2-4.1-7.6-9.3-7.6Z"/><path fill="var(--line-bg,#06c755)" d="M6.4 8.6h.9v3.6h2v.8H6.4Zm3.4 0h.9V13h-.9Zm1.8 0h.8l1.9 2.8V8.6h.9V13h-.8l-1.9-2.8V13h-.9Zm4.4 0h2.9v.8h-2v1h2v.8h-2v1h2v.8h-2.9Z"/></svg><span class="zh">LINE 諮詢</span><span class="en">LINE</span></a>
 </body>
 </html>

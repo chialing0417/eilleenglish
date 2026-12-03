@@ -152,3 +152,13 @@ footer .wrap.fl{padding-bottom:12px;margin-bottom:12px;border-bottom:1px solid v
 .dd:hover .dd-menu,.dd:focus-within .dd-menu,.dd.open .dd-menu{display:block}
 .dd:hover .dd-btn svg,.dd.open .dd-btn svg{transform:rotate(180deg)}
 @media(max-width:1260px){nav.open .dd{flex-direction:column}nav.open .dd-btn{padding:12px 0;font-size:17px;border-bottom:1px solid var(--line);pointer-events:none}nav.open .dd-btn svg{display:none}nav.open .dd-menu{display:block;position:static;border:0;padding:0;min-width:0;background:none}nav.open .dd-menu a{padding:12px 0 12px 18px!important}}
+
+.copy.line{background:#06c755;border-color:#06c755;color:#fff;--line-bg:#06c755}
+.copy.line:hover{background:#05b04b;border-color:#05b04b;--line-bg:#05b04b}
+.line-fab{position:fixed;right:max(16px,env(safe-area-inset-right));bottom:max(16px,env(safe-area-inset-bottom));z-index:6;display:inline-flex;align-items:center;gap:6px;height:48px;padding:0 18px 0 14px;border-radius:24px;background:#06c755;color:#fff;--line-bg:#06c755;text-decoration:none;font:500 15px/1 "Noto Sans TC",system-ui,sans-serif;box-shadow:0 4px 14px rgba(0,0,0,.18)}
+.line-fab:hover{background:#05b04b;--line-bg:#05b04b}
+.line-fab:focus-visible{outline:2px solid var(--deep);outline-offset:3px}
+.line-fab .bi{width:24px;height:24px}
+@media print{.line-fab{display:none}}
+footer{padding-bottom:88px!important}
+
